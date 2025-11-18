@@ -1,6 +1,17 @@
 # AcQuickDesign
 A program for editing AC designs live in memory.  
 
+# Requirements
+Make sure the .NET 9.0 runtime is installed or the terminal window will immediately close:  
+https://dotnet.microsoft.com/en-us/download/dotnet/9.0  
+
+Select ".NET Desktop Runtime" if you are on Windows and don't mind extra support for other .NET 9.0 programs using UI.  
+Select ".NET Runtime" otherwise.  
+
+Most users will need the x64 installer.  
+I'm not sure if this program works on other operating systems or CPU architectures.  
+This program has only been tested on Windows x64.  
+
 # Compatibility
 This program currently only supports US 1.35 Armored Core For Answer in RPCS3.  
 Windows is the only tested version but linux *may* work.  
